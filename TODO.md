@@ -10,9 +10,7 @@
 - [ ] UI 구상 ⭐️⭐️⭐️⭐️⭐️
 - [ ] UI 구현 ⭐️⭐️⭐️⭐️⭐️
 - [ ] 다크 모드
-- [ ] SEO 대응
 - [ ] 카테고리
-- [ ] Google Analytics 도입
 - [ ] favicon, ogImage 만들기!
 - [ ] posts에 세부 카테고리 추가
 - [ ] about 페이지 내부에 지금까지의 경력, 프로젝트를 소개
@@ -22,6 +20,11 @@
 - [ ] 타입스크립트 도입
 
 # Done
+
+## 2021.10.06
+
+- [x] Google, Naver, Daum SEO 대응
+- [x] Google Analytics 도입
 
 ## 2021.10.05
 
