@@ -11,3 +11,4 @@
 - [ ] 카테고리
 - [ ] Google Analytics 도입
 - [ ] 커스텀 도메인 (블로그 큰 틀이 잡히면)
+- [ ] favicon, ogImage 만들기!
