@@ -26,6 +26,7 @@
 
 - [x] 포스팅 Reading Time 추가
 - [x] 가독성을 위해, 본문 폰트를 Spoqa Han Sans로 변경
+- [x] 코드 블럭에 해당 코드의 language를 나타내는 라벨 추가
 
 ## 2021.10.07
 
