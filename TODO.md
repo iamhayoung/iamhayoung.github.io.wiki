@@ -32,7 +32,7 @@
 ## 2021.10.16
 
 - [x] 포스팅 Reading Time 추가
-- [x] 가독성을 위해, 본문 폰트를 Spoqa Han Sans로 변경
+- [x] 가독성을 위해, 한국어/일본어 폰트는 Spoqa Han Sans, 영어 폰트는 Poppins로 변경
 - [x] 코드 블럭에 해당 코드의 language를 나타내는 라벨 추가
 
 ## 2021.10.07
