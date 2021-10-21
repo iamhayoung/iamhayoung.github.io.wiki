@@ -22,12 +22,13 @@
 - [ ] Top으로 이동 버튼 추가
 - [ ] 웹 접근성 고려 (모바일 메뉴 키보드로 열고 닫기, 키보드로 메뉴 조작 등) ⭐️⭐️⭐️
 - [ ] SCSS에서 styled-component로 갈아타기😇
+- [ ] SP 버전 Header의 햄버거 메뉴 오픈 시 transition 추가
 
 # Done
 
 ## 2021.10.22
 
-- [x] PC 버전 Header 리뉴얼
+- [x] PC, SP 버전 Header 리뉴얼
 
 ## 2021.10.16
 
