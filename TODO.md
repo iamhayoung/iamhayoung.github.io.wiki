@@ -23,6 +23,7 @@
 - [ ] 웹 접근성 고려 (모바일 메뉴 키보드로 열고 닫기, 키보드로 메뉴 조작 등) ⭐️⭐️⭐️
 - [ ] SCSS에서 styled-component로 갈아타기😇
 - [ ] SP 버전 Header의 햄버거 메뉴 오픈 시 transition 추가
+- [ ] ogImage　추가
 
 # Done
 
