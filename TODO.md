@@ -28,6 +28,10 @@
 
 # Done
 
+## 2022.05.16
+
+- [x] 도메인 rename (hayoung.life → iamhayoung.dev)
+
 ## 2021.10.31
 
 - [x] 포스팅 prev, next 버튼 리뉴얼
